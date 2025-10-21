@@ -10,6 +10,8 @@ Router.map(function () {
   { path: 'timepath-test-task-response-e/:id' });
   this.route('timepath-test-task-response-e.new',
   { path: 'timepath-test-task-response-e/new' });
+  this.route('books',
+  { path: 'books/' });
 });
 
 export default Router;

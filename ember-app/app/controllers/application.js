@@ -18,6 +18,12 @@ export default Controller.extend({
           caption: 'Форма обратной связи',
           title: 'Форма обратной связи',
           children: null
+        },
+        {
+          link: 'books',
+          caption: 'Книги',
+          title: 'Книги',
+          children: null
         }
       ]
     };
